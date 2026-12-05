@@ -1,0 +1,149 @@
+{
+  "cidade": "Várzea Grande",
+  "estado": "MT",
+  "slug": "varzea-grande",
+  "latitude": -15.5625,
+  "longitude": -56.2428,
+  "atualizado_em": "2026-12-05T14:09:13.478175+00:00",
+  "previsao": [
+    {
+      "data": "2026-12-05",
+      "min": 23,
+      "max": 35,
+      "condicao": "Parcialmente Nublado",
+      "condicao_codigo": "pn",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2026-12-06",
+      "min": 26,
+      "max": 32,
+      "condicao": "Chuva",
+      "condicao_codigo": "c",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2026-12-07",
+      "min": 25,
+      "max": 33,
+      "condicao": "Chuvas Isoladas",
+      "condicao_codigo": "ci",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2026-12-08",
+      "min": 26,
+      "max": 35,
+      "condicao": "Chuva",
+      "condicao_codigo": "c",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    }
+  ],
+  "reservatorio": {
+    "nome": "Manso",
+    "nivel_pct": 69.7,
+    "variacao_semana_pct": 0.0,
+    "data_medicao": "2026-12-04",
+    "distancia_km": 91.3,
+    "aproximado": true,
+    "tipo": "RCU",
+    "acumula": true,
+    "nota": "Reservatório hidrelétrico mais próximo (91km). Pode não ser o sistema de abastecimento desta cidade.",
+    "fonte": "ONS / ANA",
+    "atualizado_em": "2026-12-05T15:49:20.108614+00:00"
+  },
+  "queimadas": {
+    "focos_100km": 0,
+    "fonte": "NASA FIRMS / INPE",
+    "atualizado_em": "2026-12-05T15:49:23.681078+00:00"
+  },
+  "uv": {
+    "indice": 8.5,
+    "categoria": "Muito Alto",
+    "fonte": "Open-Meteo",
+    "pico_inicio": "10:00",
+    "pico_fim": "14:00"
+  },
+  "qualidade_ar": {
+    "indice": 35,
+    "categoria": "Boa",
+    "principal_poluente": "PM2.5",
+    "pm25": 2.6,
+    "pm10": 2.6,
+    "no2": 4.6,
+    "o3": 58.0,
+    "fonte": "Open-Meteo / Copernicus",
+    "atualizado_em": "2026-12-05T11:02:00.865536+00:00"
+  },
+  "sol": {
+    "nascer": "06:05",
+    "por": "19:05",
+    "duracao_h": 13.0,
+    "estacao": "Primavera",
+    "fonte": "Open-Meteo"
+  },
+  "lua": {
+    "nome": "Quarto Minguante",
+    "iluminacao_pct": 19.0,
+    "fase_pct": 85.5,
+    "dias_proxima_cheia": 10,
+    "fonte": "Cálculo astronômico"
+  },
+  "temperatura_atual": 25.9,
+  "vento": {
+    "velocidade_kmh": 4.3,
+    "direcao_graus": 180,
+    "direcao": "S",
+    "max_kmh": 9.8,
+    "rajada_kmh": 25.9,
+    "direcao_dominante": "SSE",
+    "fonte": "Open-Meteo"
+  },
+  "umidade_pct": 88,
+  "pressao_hpa": 1013,
+  "ponto_orvalho_c": 23.7,
+  "dengue": {
+    "nivel_alerta": 1,
+    "nivel_label": "Atenção",
+    "nivel_incidencia": 1,
+    "nivel_incidencia_label": "Média",
+    "casos_semana": 11,
+    "casos_estimados": 34,
+    "incidencia_100k": 10.8,
+    "populacao": 315711,
+    "semana_epidemiologica": 202645,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-11-24T19:39:35.314497+00:00"
+  },
+  "chikungunya": {
+    "nivel_alerta": 1,
+    "nivel_label": "Atenção",
+    "nivel_incidencia": 0,
+    "nivel_incidencia_label": "Baixa",
+    "casos_semana": 1,
+    "casos_estimados": 2,
+    "incidencia_100k": 0.6,
+    "populacao": 315711,
+    "semana_epidemiologica": 202645,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-11-24T19:39:35.314497+00:00"
+  },
+  "_clima_em": "2026-12-05T11:02:00.865536+00:00",
+  "agua": {
+    "parametro": "Escherichia coli",
+    "amostras": 327,
+    "com_presenca": 14,
+    "pct_conformes": 95.7,
+    "periodo": "2026",
+    "fonte": "SISAGUA / Ministério da Saúde",
+    "atualizado_em": "2026-11-15T14:24:23.360029+00:00"
+  }
+}
