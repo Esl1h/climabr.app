@@ -1,0 +1,202 @@
+{
+  "cidade": "Salvador",
+  "estado": "BA",
+  "slug": "salvador",
+  "latitude": -12.8735,
+  "longitude": -38.5147,
+  "atualizado_em": "2026-12-12T01:07:26.326152+00:00",
+  "previsao": [
+    {
+      "data": "2026-12-11",
+      "min": 24.4,
+      "max": 30.8,
+      "condicao": "Chuvisco moderado",
+      "condicao_codigo": 53,
+      "chuva_mm": 3.7,
+      "uv": 9.5,
+      "nascer_sol": "05:01",
+      "por_sol": "17:53"
+    },
+    {
+      "data": "2026-12-12",
+      "min": 24.5,
+      "max": 33.1,
+      "condicao": "Chuvisco moderado",
+      "condicao_codigo": 53,
+      "chuva_mm": 3.2,
+      "uv": 9.0,
+      "nascer_sol": "05:01",
+      "por_sol": "17:53"
+    },
+    {
+      "data": "2026-12-13",
+      "min": 24.8,
+      "max": 32.5,
+      "condicao": "Chuvisco moderado",
+      "condicao_codigo": 53,
+      "chuva_mm": 3.3,
+      "uv": 9.4,
+      "nascer_sol": "05:01",
+      "por_sol": "17:54"
+    },
+    {
+      "data": "2026-12-14",
+      "min": 24.6,
+      "max": 33.6,
+      "condicao": "Chuvisco leve",
+      "condicao_codigo": 51,
+      "chuva_mm": 0.2,
+      "uv": 9.4,
+      "nascer_sol": "05:02",
+      "por_sol": "17:54"
+    },
+    {
+      "data": "2026-12-15",
+      "min": 24.5,
+      "max": 33.0,
+      "condicao": "Encoberto",
+      "condicao_codigo": 3,
+      "chuva_mm": 0,
+      "uv": 9.4,
+      "nascer_sol": "05:02",
+      "por_sol": "17:55"
+    },
+    {
+      "data": "2026-12-16",
+      "min": 23.7,
+      "max": 33.8,
+      "condicao": "Parcialmente nublado",
+      "condicao_codigo": 2,
+      "chuva_mm": 0,
+      "uv": 9.4,
+      "nascer_sol": "05:03",
+      "por_sol": "17:55"
+    },
+    {
+      "data": "2026-12-17",
+      "min": 23.3,
+      "max": 34.4,
+      "condicao": "Parcialmente nublado",
+      "condicao_codigo": 2,
+      "chuva_mm": 0,
+      "uv": 9.6,
+      "nascer_sol": "05:03",
+      "por_sol": "17:56"
+    }
+  ],
+  "reservatorio": {
+    "nome": "Pedra Do Cavalo",
+    "nivel_pct": 84.5,
+    "variacao_semana_pct": 0.0,
+    "data_medicao": "2026-12-10",
+    "distancia_km": 62.0,
+    "aproximado": true,
+    "tipo": "RCU",
+    "acumula": true,
+    "nota": "Reservatório hidrelétrico mais próximo (62km). Pode não ser o sistema de abastecimento desta cidade.",
+    "fonte": "ONS / ANA",
+    "atualizado_em": "2026-12-11T23:47:02.487229+00:00"
+  },
+  "queimadas": {
+    "focos_100km": 22,
+    "fonte": "NASA FIRMS / INPE",
+    "atualizado_em": "2026-12-11T23:47:04.724183+00:00"
+  },
+  "uv": {
+    "indice": 9.5,
+    "categoria": "Muito Alto",
+    "fonte": "Open-Meteo",
+    "pico_inicio": "10:00",
+    "pico_fim": "14:00"
+  },
+  "qualidade_ar": {
+    "indice": 55,
+    "categoria": "Moderada",
+    "principal_poluente": "PM2.5",
+    "pm25": 7.2,
+    "pm10": 9.8,
+    "no2": 5.9,
+    "o3": 24.0,
+    "fonte": "Open-Meteo / Copernicus",
+    "atualizado_em": "2026-12-12T01:07:26.326152+00:00"
+  },
+  "sol": {
+    "nascer": "05:01",
+    "por": "17:53",
+    "duracao_h": 12.9,
+    "estacao": "Primavera",
+    "fonte": "Open-Meteo"
+  },
+  "lua": {
+    "nome": "Nova",
+    "iluminacao_pct": 8.0,
+    "fase_pct": 9.2,
+    "dias_proxima_cheia": 12,
+    "fonte": "Cálculo astronômico"
+  },
+  "temperatura_atual": 26.6,
+  "vento": {
+    "velocidade_kmh": 10.4,
+    "direcao_graus": 75,
+    "direcao": "ENE",
+    "max_kmh": 15.1,
+    "rajada_kmh": 34.9,
+    "direcao_dominante": "E",
+    "fonte": "Open-Meteo",
+    "atualizado_em": "2026-12-12T01:17:46.378823+00:00"
+  },
+  "umidade_pct": 83,
+  "pressao_hpa": 1014,
+  "ponto_orvalho_c": 23.5,
+  "dengue": {
+    "nivel_alerta": 2,
+    "nivel_label": "Alerta",
+    "nivel_incidencia": 1,
+    "nivel_incidencia_label": "Média",
+    "casos_semana": 15,
+    "casos_estimados": 110,
+    "incidencia_100k": 4.2,
+    "populacao": 2610987,
+    "semana_epidemiologica": 202646,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-11-29T17:00:40.064510+00:00"
+  },
+  "chikungunya": {
+    "nivel_alerta": 2,
+    "nivel_label": "Alerta",
+    "nivel_incidencia": 1,
+    "nivel_incidencia_label": "Média",
+    "casos_semana": 7,
+    "casos_estimados": 44,
+    "incidencia_100k": 1.7,
+    "populacao": 2610987,
+    "semana_epidemiologica": 202646,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-11-29T17:00:40.064510+00:00"
+  },
+  "_clima_em": "2026-12-12T01:07:26.326152+00:00",
+  "ondas": {
+    "altura_m": 0.48,
+    "altura_max_m": 0.48,
+    "periodo_s": 6.0,
+    "direcao_graus": 118,
+    "direcao": "ESE",
+    "swell_altura_m": 0.38,
+    "swell_periodo_s": 5.5,
+    "swell_direcao": "ESE",
+    "surf_nivel": "razoavel",
+    "surf_emoji": "🟡",
+    "surf_descricao": "Surf razoável",
+    "fonte": "Open-Meteo Marine",
+    "atualizado_em": "2026-12-12T01:17:46.378823+00:00"
+  },
+  "agua": {
+    "parametro": "Escherichia coli",
+    "amostras": 1278,
+    "com_presenca": 5,
+    "pct_conformes": 99.6,
+    "periodo": "2026",
+    "fonte": "SISAGUA / Ministério da Saúde",
+    "atualizado_em": "2026-11-15T14:24:23.360029+00:00"
+  }
+}
