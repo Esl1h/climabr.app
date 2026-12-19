@@ -1,0 +1,177 @@
+{
+  "cidade": "Lavras",
+  "estado": "MG",
+  "slug": "lavras",
+  "latitude": -21.2647,
+  "longitude": -45.0385,
+  "atualizado_em": "2026-12-19T13:49:12.762847+00:00",
+  "previsao": [
+    {
+      "data": "2026-12-19",
+      "min": 19.7,
+      "max": 28.9,
+      "condicao": "Tempestade",
+      "condicao_codigo": 95,
+      "chuva_mm": 4.2,
+      "uv": 9.8,
+      "nascer_sol": "05:14",
+      "por_sol": "18:40"
+    },
+    {
+      "data": "2026-12-20",
+      "min": 18.1,
+      "max": 29.0,
+      "condicao": "Chuva isolada moderada",
+      "condicao_codigo": 81,
+      "chuva_mm": 10.6,
+      "uv": 9.8,
+      "nascer_sol": "05:14",
+      "por_sol": "18:40"
+    },
+    {
+      "data": "2026-12-21",
+      "min": 19.3,
+      "max": 29.0,
+      "condicao": "Tempestade",
+      "condicao_codigo": 95,
+      "chuva_mm": 2.2,
+      "uv": 9.7,
+      "nascer_sol": "05:15",
+      "por_sol": "18:41"
+    },
+    {
+      "data": "2026-12-22",
+      "min": 19.7,
+      "max": 29.8,
+      "condicao": "Encoberto",
+      "condicao_codigo": 3,
+      "chuva_mm": 0,
+      "uv": 9.8,
+      "nascer_sol": "05:15",
+      "por_sol": "18:41"
+    },
+    {
+      "data": "2026-12-23",
+      "min": 20.4,
+      "max": 30.5,
+      "condicao": "Encoberto",
+      "condicao_codigo": 3,
+      "chuva_mm": 0,
+      "uv": 9.8,
+      "nascer_sol": "05:16",
+      "por_sol": "18:42"
+    },
+    {
+      "data": "2026-12-24",
+      "min": 20.3,
+      "max": 31.2,
+      "condicao": "Chuvisco moderado",
+      "condicao_codigo": 53,
+      "chuva_mm": 2.1,
+      "uv": 9.8,
+      "nascer_sol": "05:16",
+      "por_sol": "18:42"
+    },
+    {
+      "data": "2026-12-25",
+      "min": 19.8,
+      "max": 31.4,
+      "condicao": "Parcialmente nublado",
+      "condicao_codigo": 2,
+      "chuva_mm": 0,
+      "uv": 9.4,
+      "nascer_sol": "05:17",
+      "por_sol": "18:42"
+    }
+  ],
+  "reservatorio": {
+    "nome": "Funil-Mg",
+    "nivel_pct": 69.9,
+    "variacao_semana_pct": 0.0,
+    "data_medicao": "2026-12-18",
+    "distancia_km": 13.6,
+    "aproximado": true,
+    "tipo": "FIO",
+    "acumula": false,
+    "nota": "Reservatório hidrelétrico mais próximo (14km). Pode não ser o sistema de abastecimento desta cidade.",
+    "fonte": "ONS / ANA",
+    "atualizado_em": "2026-12-19T12:36:39.874347+00:00"
+  },
+  "queimadas": {
+    "focos_100km": 0,
+    "fonte": "NASA FIRMS / INPE",
+    "atualizado_em": "2026-12-19T12:36:41.653272+00:00"
+  },
+  "uv": {
+    "indice": 9.8,
+    "categoria": "Muito Alto",
+    "fonte": "Open-Meteo",
+    "pico_inicio": "10:00",
+    "pico_fim": "14:00"
+  },
+  "qualidade_ar": {
+    "indice": 39,
+    "categoria": "Boa",
+    "principal_poluente": "PM2.5",
+    "pm25": 5.8,
+    "pm10": 6.1,
+    "no2": 0.8,
+    "o3": 97.0,
+    "fonte": "Open-Meteo / Copernicus",
+    "atualizado_em": "2026-12-19T13:49:12.762847+00:00"
+  },
+  "sol": {
+    "nascer": "05:14",
+    "por": "18:40",
+    "duracao_h": 13.4,
+    "estacao": "Primavera",
+    "fonte": "Open-Meteo"
+  },
+  "lua": {
+    "nome": "Quarto Crescente",
+    "iluminacao_pct": 74.0,
+    "fase_pct": 32.9,
+    "dias_proxima_cheia": 5,
+    "fonte": "Cálculo astronômico"
+  },
+  "temperatura_atual": 27.5,
+  "vento": {
+    "velocidade_kmh": 9.8,
+    "direcao_graus": 302,
+    "direcao": "ONO",
+    "max_kmh": 14.3,
+    "rajada_kmh": 36.4,
+    "direcao_dominante": "NNO",
+    "fonte": "Open-Meteo"
+  },
+  "umidade_pct": 60,
+  "pressao_hpa": 1015,
+  "ponto_orvalho_c": 19.1,
+  "dengue": {
+    "nivel_alerta": 2,
+    "nivel_label": "Alerta",
+    "nivel_incidencia": 1,
+    "nivel_incidencia_label": "Média",
+    "casos_semana": 6,
+    "casos_estimados": 36,
+    "incidencia_100k": 36.5,
+    "populacao": 98602,
+    "semana_epidemiologica": 202648,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-12-16T03:47:32.550209+00:00"
+  },
+  "chikungunya": {
+    "nivel_alerta": 1,
+    "nivel_label": "Atenção",
+    "nivel_incidencia": 0,
+    "nivel_incidencia_label": "Baixa",
+    "casos_semana": 0,
+    "casos_estimados": 0,
+    "incidencia_100k": 0.0,
+    "populacao": 98602,
+    "semana_epidemiologica": 202648,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-12-16T03:47:32.550209+00:00"
+  },
+  "_clima_em": "2026-12-19T13:49:12.762847+00:00"
+}
