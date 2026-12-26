@@ -1,0 +1,149 @@
+{
+  "cidade": "Sapezal",
+  "estado": "MT",
+  "slug": "sapezal",
+  "latitude": -13.1544,
+  "longitude": -58.6535,
+  "atualizado_em": "2026-12-26T11:36:13.571888+00:00",
+  "previsao": [
+    {
+      "data": "2026-12-26",
+      "min": 24,
+      "max": 32,
+      "condicao": "Parcialmente Nublado",
+      "condicao_codigo": "pn",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2026-12-27",
+      "min": 23,
+      "max": 32,
+      "condicao": "Chuva",
+      "condicao_codigo": "c",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2026-12-28",
+      "min": 22,
+      "max": 31,
+      "condicao": "Parcialmente Nublado",
+      "condicao_codigo": "pn",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2026-12-29",
+      "min": 22,
+      "max": 34,
+      "condicao": "Chuvas Isoladas",
+      "condicao_codigo": "ci",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    }
+  ],
+  "reservatorio": {
+    "nome": "Juruena",
+    "nivel_pct": 0.0,
+    "variacao_semana_pct": 0.0,
+    "data_medicao": "2026-12-25",
+    "distancia_km": 47.0,
+    "aproximado": true,
+    "tipo": "FIO",
+    "acumula": false,
+    "nota": "Reservatório hidrelétrico mais próximo (47km). Pode não ser o sistema de abastecimento desta cidade.",
+    "fonte": "ONS / ANA",
+    "atualizado_em": "2026-12-26T13:30:50.726573+00:00"
+  },
+  "queimadas": {
+    "focos_100km": 15,
+    "fonte": "NASA FIRMS / INPE",
+    "atualizado_em": "2026-12-26T13:30:53.028200+00:00"
+  },
+  "uv": {
+    "indice": 9.5,
+    "categoria": "Muito Alto",
+    "fonte": "Open-Meteo",
+    "pico_inicio": "10:00",
+    "pico_fim": "14:00"
+  },
+  "qualidade_ar": {
+    "indice": 61,
+    "categoria": "Moderada",
+    "principal_poluente": "PM2.5",
+    "pm25": 12.9,
+    "pm10": 13.9,
+    "no2": 2.7,
+    "o3": 18.0,
+    "fonte": "Open-Meteo / Copernicus",
+    "atualizado_em": "2026-12-26T08:55:09.092565+00:00"
+  },
+  "sol": {
+    "nascer": "06:28",
+    "por": "19:22",
+    "duracao_h": 12.9,
+    "estacao": "Verão",
+    "fonte": "Open-Meteo"
+  },
+  "lua": {
+    "nome": "Cheia",
+    "iluminacao_pct": 96.0,
+    "fase_pct": 56.6,
+    "dias_proxima_cheia": 2,
+    "fonte": "Cálculo astronômico"
+  },
+  "temperatura_atual": 22.6,
+  "vento": {
+    "velocidade_kmh": 6.6,
+    "direcao_graus": 287,
+    "direcao": "ONO",
+    "max_kmh": 12.2,
+    "rajada_kmh": 31.3,
+    "direcao_dominante": "NNO",
+    "fonte": "Open-Meteo"
+  },
+  "umidade_pct": 94,
+  "pressao_hpa": 1010,
+  "ponto_orvalho_c": 21.6,
+  "dengue": {
+    "nivel_alerta": 4,
+    "nivel_label": "Emergência",
+    "nivel_incidencia": 2,
+    "nivel_incidencia_label": "Alta",
+    "casos_semana": 15,
+    "casos_estimados": 81,
+    "incidencia_100k": 277.0,
+    "populacao": 29240,
+    "semana_epidemiologica": 202649,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-12-19T14:09:07.107734+00:00"
+  },
+  "chikungunya": {
+    "nivel_alerta": 1,
+    "nivel_label": "Atenção",
+    "nivel_incidencia": 0,
+    "nivel_incidencia_label": "Baixa",
+    "casos_semana": 0,
+    "casos_estimados": 2,
+    "incidencia_100k": 6.8,
+    "populacao": 29240,
+    "semana_epidemiologica": 202649,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-12-19T14:09:07.107734+00:00"
+  },
+  "_clima_em": "2026-12-26T08:55:09.092565+00:00",
+  "agua": {
+    "parametro": "Escherichia coli",
+    "amostras": 120,
+    "com_presenca": 0,
+    "pct_conformes": 100.0,
+    "periodo": "2026",
+    "fonte": "SISAGUA / Ministério da Saúde",
+    "atualizado_em": "2026-11-15T14:24:23.360029+00:00"
+  }
+}

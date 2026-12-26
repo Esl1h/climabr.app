@@ -1,0 +1,194 @@
+{
+  "cidade": "São Paulo",
+  "estado": "SP",
+  "slug": "sao-paulo",
+  "latitude": -23.6501,
+  "longitude": -46.6481,
+  "atualizado_em": "2026-12-26T15:17:18.402724+00:00",
+  "previsao": [
+    {
+      "data": "2026-12-26",
+      "min": 24.9,
+      "max": 36.7,
+      "condicao": "Encoberto",
+      "condicao_codigo": 3,
+      "chuva_mm": 0,
+      "uv": 9.9,
+      "nascer_sol": "05:19",
+      "por_sol": "18:54"
+    },
+    {
+      "data": "2026-12-27",
+      "min": 23.4,
+      "max": 34.9,
+      "condicao": "Chuva isolada leve",
+      "condicao_codigo": 80,
+      "chuva_mm": 5.8,
+      "uv": 9.9,
+      "nascer_sol": "05:19",
+      "por_sol": "18:55"
+    },
+    {
+      "data": "2026-12-28",
+      "min": 22.8,
+      "max": 32.0,
+      "condicao": "Tempestade",
+      "condicao_codigo": 95,
+      "chuva_mm": 2.9,
+      "uv": 9.9,
+      "nascer_sol": "05:20",
+      "por_sol": "18:55"
+    },
+    {
+      "data": "2026-12-29",
+      "min": 22.5,
+      "max": 36.8,
+      "condicao": "Chuvisco leve",
+      "condicao_codigo": 51,
+      "chuva_mm": 0.5,
+      "uv": 9.9,
+      "nascer_sol": "05:20",
+      "por_sol": "18:55"
+    },
+    {
+      "data": "2026-12-30",
+      "min": 24.0,
+      "max": 38.5,
+      "condicao": "Chuvisco leve",
+      "condicao_codigo": 51,
+      "chuva_mm": 0.3,
+      "uv": 9.9,
+      "nascer_sol": "05:21",
+      "por_sol": "18:56"
+    },
+    {
+      "data": "2026-12-31",
+      "min": 24.6,
+      "max": 38.4,
+      "condicao": "Chuvisco leve",
+      "condicao_codigo": 51,
+      "chuva_mm": 0.6,
+      "uv": 10.1,
+      "nascer_sol": "05:22",
+      "por_sol": "18:56"
+    },
+    {
+      "data": "2027-01-01",
+      "min": 22.3,
+      "max": 35.0,
+      "condicao": "Chuvisco leve",
+      "condicao_codigo": 51,
+      "chuva_mm": 0.6,
+      "uv": 3.2,
+      "nascer_sol": "05:22",
+      "por_sol": "18:56"
+    }
+  ],
+  "reservatorio": {
+    "nome": "Sistema Integrado Metropolitano",
+    "nivel_pct": 79.3,
+    "variacao_semana_pct": 0.0,
+    "variacao_diaria_pct": 0.0,
+    "data_medicao": "2026-12-26",
+    "sistema_id": 75,
+    "fonte": "SABESP",
+    "atualizado_em": "2026-12-26T14:58:29.513126+00:00"
+  },
+  "queimadas": {
+    "focos_100km": 18,
+    "fonte": "NASA FIRMS / INPE",
+    "atualizado_em": "2026-12-26T13:30:53.028200+00:00"
+  },
+  "uv": {
+    "indice": 9.9,
+    "categoria": "Muito Alto",
+    "fonte": "Open-Meteo",
+    "pico_inicio": "10:00",
+    "pico_fim": "14:00"
+  },
+  "qualidade_ar": {
+    "indice": 73,
+    "categoria": "Moderada",
+    "principal_poluente": "PM2.5",
+    "pm25": 3.0,
+    "pm10": 3.0,
+    "no2": 2.3,
+    "o3": 152.0,
+    "fonte": "Open-Meteo / Copernicus",
+    "atualizado_em": "2026-12-26T14:39:14.047950+00:00"
+  },
+  "sol": {
+    "nascer": "05:19",
+    "por": "18:54",
+    "duracao_h": 13.6,
+    "estacao": "Verão",
+    "fonte": "Open-Meteo"
+  },
+  "lua": {
+    "nome": "Cheia",
+    "iluminacao_pct": 96.0,
+    "fase_pct": 56.6,
+    "dias_proxima_cheia": 2,
+    "fonte": "Cálculo astronômico"
+  },
+  "temperatura_atual": 35.9,
+  "dengue": {
+    "nivel_alerta": 3,
+    "nivel_label": "Alerta Alto",
+    "nivel_incidencia": 1,
+    "nivel_incidencia_label": "Média",
+    "casos_semana": 473,
+    "casos_estimados": 2032,
+    "incidencia_100k": 16.7,
+    "populacao": 12200180,
+    "semana_epidemiologica": 202649,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-12-17T15:12:26.253652+00:00"
+  },
+  "chikungunya": {
+    "nivel_alerta": 1,
+    "nivel_label": "Atenção",
+    "nivel_incidencia": 0,
+    "nivel_incidencia_label": "Baixa",
+    "casos_semana": 1,
+    "casos_estimados": 7,
+    "incidencia_100k": 0.1,
+    "populacao": 12200180,
+    "semana_epidemiologica": 202649,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-12-17T15:12:26.253652+00:00"
+  },
+  "vento": {
+    "velocidade_kmh": 13.9,
+    "direcao_graus": 320,
+    "direcao": "NO",
+    "max_kmh": 15.9,
+    "rajada_kmh": 43.6,
+    "direcao_dominante": "NO",
+    "fonte": "Open-Meteo"
+  },
+  "_clima_em": "2026-12-26T14:39:14.047950+00:00",
+  "umidade_pct": 25,
+  "pressao_hpa": 1010,
+  "ponto_orvalho_c": 12.7,
+  "alagamentos": {
+    "data": "2026-12-26",
+    "pontos_total": 0,
+    "ativos": 0,
+    "ativos_intransitaveis": 0,
+    "intransitaveis_total": 0,
+    "pontos": [],
+    "fonte": "CGE / Prefeitura de São Paulo",
+    "url": "https://www.cgesp.org/v3/alagamentos.jsp",
+    "atualizado_em": "2026-12-26T12:17:17.026078-03:00"
+  },
+  "agua": {
+    "parametro": "Escherichia coli",
+    "amostras": 9959,
+    "com_presenca": 54,
+    "pct_conformes": 99.5,
+    "periodo": "2026",
+    "fonte": "SISAGUA / Ministério da Saúde",
+    "atualizado_em": "2026-11-08T13:57:07.054740+00:00"
+  }
+}
