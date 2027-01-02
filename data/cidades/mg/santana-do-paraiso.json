@@ -1,0 +1,149 @@
+{
+  "cidade": "Santana do Paraíso",
+  "estado": "MG",
+  "slug": "santana-do-paraiso",
+  "latitude": -19.3851,
+  "longitude": -42.5205,
+  "atualizado_em": "2027-01-02T12:09:53.355793+00:00",
+  "previsao": [
+    {
+      "data": "2027-01-02",
+      "min": 22,
+      "max": 34,
+      "condicao": "Parcialmente Nublado",
+      "condicao_codigo": "pn",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2027-01-03",
+      "min": 21,
+      "max": 30,
+      "condicao": "Parcialmente Nublado",
+      "condicao_codigo": "pn",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2027-01-04",
+      "min": 20,
+      "max": 32,
+      "condicao": "Parcialmente Nublado",
+      "condicao_codigo": "pn",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2027-01-05",
+      "min": 23,
+      "max": 35,
+      "condicao": "Chuvas Isoladas",
+      "condicao_codigo": "ci",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    }
+  ],
+  "reservatorio": {
+    "nome": "Porto Estrela",
+    "nivel_pct": 25.5,
+    "variacao_semana_pct": 0.0,
+    "data_medicao": "2026-12-31",
+    "distancia_km": 33.6,
+    "aproximado": true,
+    "tipo": "RCU",
+    "acumula": true,
+    "nota": "Reservatório hidrelétrico mais próximo (34km). Pode não ser o sistema de abastecimento desta cidade.",
+    "fonte": "ONS / ANA",
+    "atualizado_em": "2027-01-01T15:12:24.930625+00:00"
+  },
+  "queimadas": {
+    "focos_100km": 25,
+    "fonte": "NASA FIRMS / INPE",
+    "atualizado_em": "2027-01-01T15:12:27.915536+00:00"
+  },
+  "uv": {
+    "indice": 9.7,
+    "categoria": "Muito Alto",
+    "fonte": "Open-Meteo",
+    "pico_inicio": "10:00",
+    "pico_fim": "14:00"
+  },
+  "qualidade_ar": {
+    "indice": 24,
+    "categoria": "Boa",
+    "principal_poluente": "PM2.5",
+    "pm25": 2.3,
+    "pm10": 3.0,
+    "no2": 0.6,
+    "o3": 61.0,
+    "fonte": "Open-Meteo / Copernicus",
+    "atualizado_em": "2027-01-01T16:19:47.063894+00:00"
+  },
+  "sol": {
+    "nascer": "05:15",
+    "por": "18:31",
+    "duracao_h": 13.3,
+    "estacao": "Verão",
+    "fonte": "Open-Meteo"
+  },
+  "lua": {
+    "nome": "Quarto Minguante",
+    "iluminacao_pct": 44.0,
+    "fase_pct": 76.9,
+    "dias_proxima_cheia": 8,
+    "fonte": "Cálculo astronômico"
+  },
+  "temperatura_atual": 33.5,
+  "vento": {
+    "velocidade_kmh": 6.2,
+    "direcao_graus": 41,
+    "direcao": "NE",
+    "max_kmh": 12.7,
+    "rajada_kmh": 30.2,
+    "direcao_dominante": "NNE",
+    "fonte": "Open-Meteo"
+  },
+  "umidade_pct": 42,
+  "pressao_hpa": 1014,
+  "ponto_orvalho_c": 19.0,
+  "dengue": {
+    "nivel_alerta": 2,
+    "nivel_label": "Alerta",
+    "nivel_incidencia": 1,
+    "nivel_incidencia_label": "Média",
+    "casos_semana": 3,
+    "casos_estimados": 11,
+    "incidencia_100k": 29.6,
+    "populacao": 37113,
+    "semana_epidemiologica": 202649,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-12-20T14:23:55.017962+00:00"
+  },
+  "chikungunya": {
+    "nivel_alerta": 1,
+    "nivel_label": "Atenção",
+    "nivel_incidencia": 0,
+    "nivel_incidencia_label": "Baixa",
+    "casos_semana": 0,
+    "casos_estimados": 0,
+    "incidencia_100k": 0.0,
+    "populacao": 37113,
+    "semana_epidemiologica": 202649,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-12-20T14:23:55.017962+00:00"
+  },
+  "_clima_em": "2027-01-01T16:19:47.063894+00:00",
+  "agua": {
+    "parametro": "Escherichia coli",
+    "amostras": 3583,
+    "com_presenca": 399,
+    "pct_conformes": 88.9,
+    "periodo": "2026",
+    "fonte": "SISAGUA / Ministério da Saúde",
+    "atualizado_em": "2026-09-13T12:25:21.021255+00:00"
+  }
+}

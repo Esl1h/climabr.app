@@ -1,0 +1,165 @@
+{
+  "cidade": "Salvador",
+  "estado": "BA",
+  "slug": "salvador",
+  "latitude": -12.8735,
+  "longitude": -38.5147,
+  "atualizado_em": "2027-01-02T11:54:17.757963+00:00",
+  "previsao": [
+    {
+      "data": "2027-01-02",
+      "min": 24,
+      "max": 34,
+      "condicao": "Parcialmente Nublado",
+      "condicao_codigo": "pn",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2027-01-03",
+      "min": 24,
+      "max": 33,
+      "condicao": "Parcialmente Nublado",
+      "condicao_codigo": "pn",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2027-01-04",
+      "min": 25,
+      "max": 34,
+      "condicao": "Parcialmente Nublado",
+      "condicao_codigo": "pn",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2027-01-05",
+      "min": 25,
+      "max": 34,
+      "condicao": "Parcialmente Nublado",
+      "condicao_codigo": "pn",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    }
+  ],
+  "reservatorio": {
+    "nome": "Pedra Do Cavalo",
+    "nivel_pct": 79.8,
+    "variacao_semana_pct": 0.0,
+    "data_medicao": "2026-12-31",
+    "distancia_km": 62.0,
+    "aproximado": true,
+    "tipo": "RCU",
+    "acumula": true,
+    "nota": "Reservatório hidrelétrico mais próximo (62km). Pode não ser o sistema de abastecimento desta cidade.",
+    "fonte": "ONS / ANA",
+    "atualizado_em": "2027-01-01T15:12:24.930625+00:00"
+  },
+  "queimadas": {
+    "focos_100km": 3,
+    "fonte": "NASA FIRMS / INPE",
+    "atualizado_em": "2027-01-01T15:12:27.915536+00:00"
+  },
+  "uv": {
+    "indice": 9.2,
+    "categoria": "Muito Alto",
+    "fonte": "Open-Meteo",
+    "pico_inicio": "10:00",
+    "pico_fim": "14:00"
+  },
+  "qualidade_ar": {
+    "indice": 42,
+    "categoria": "Boa",
+    "principal_poluente": "PM2.5",
+    "pm25": 8.4,
+    "pm10": 12.4,
+    "no2": 1.3,
+    "o3": 58.0,
+    "fonte": "Open-Meteo / Copernicus",
+    "atualizado_em": "2027-01-01T16:19:47.063894+00:00"
+  },
+  "sol": {
+    "nascer": "05:11",
+    "por": "18:03",
+    "duracao_h": 12.9,
+    "estacao": "Verão",
+    "fonte": "Open-Meteo"
+  },
+  "lua": {
+    "nome": "Quarto Minguante",
+    "iluminacao_pct": 44.0,
+    "fase_pct": 76.9,
+    "dias_proxima_cheia": 8,
+    "fonte": "Cálculo astronômico"
+  },
+  "temperatura_atual": 31.5,
+  "vento": {
+    "velocidade_kmh": 13.9,
+    "direcao_graus": 142,
+    "direcao": "SE",
+    "max_kmh": 14.8,
+    "rajada_kmh": 35.6,
+    "direcao_dominante": "SE",
+    "fonte": "Open-Meteo",
+    "atualizado_em": "2027-01-01T16:39:56.687901+00:00"
+  },
+  "umidade_pct": 57,
+  "pressao_hpa": 1013,
+  "ponto_orvalho_c": 21.9,
+  "dengue": {
+    "nivel_alerta": 2,
+    "nivel_label": "Alerta",
+    "nivel_incidencia": 1,
+    "nivel_incidencia_label": "Média",
+    "casos_semana": 29,
+    "casos_estimados": 109,
+    "incidencia_100k": 4.2,
+    "populacao": 2610987,
+    "semana_epidemiologica": 202650,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-12-24T15:39:01.678000+00:00"
+  },
+  "chikungunya": {
+    "nivel_alerta": 2,
+    "nivel_label": "Alerta",
+    "nivel_incidencia": 1,
+    "nivel_incidencia_label": "Média",
+    "casos_semana": 15,
+    "casos_estimados": 51,
+    "incidencia_100k": 2.0,
+    "populacao": 2610987,
+    "semana_epidemiologica": 202650,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-12-24T15:39:01.678000+00:00"
+  },
+  "_clima_em": "2027-01-01T16:19:47.063894+00:00",
+  "ondas": {
+    "altura_m": 0.36,
+    "altura_max_m": 0.36,
+    "periodo_s": 5.2,
+    "direcao_graus": 149,
+    "direcao": "SSE",
+    "swell_altura_m": 0.28,
+    "swell_periodo_s": 6.0,
+    "swell_direcao": "SE",
+    "surf_nivel": "razoavel",
+    "surf_emoji": "🟡",
+    "surf_descricao": "Surf razoável",
+    "fonte": "Open-Meteo Marine",
+    "atualizado_em": "2027-01-01T16:39:56.687901+00:00"
+  },
+  "agua": {
+    "parametro": "Escherichia coli",
+    "amostras": 1278,
+    "com_presenca": 5,
+    "pct_conformes": 99.6,
+    "periodo": "2026",
+    "fonte": "SISAGUA / Ministério da Saúde",
+    "atualizado_em": "2026-11-15T14:24:23.360029+00:00"
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "cidade": "Orindiúva",
+  "estado": "SP",
+  "slug": "orindiuva",
+  "latitude": -20.2016,
+  "longitude": -49.3555,
+  "atualizado_em": "2027-01-01T21:25:00.979681+00:00",
+  "previsao": [
+    {
+      "data": "2027-01-01",
+      "min": 24.0,
+      "max": 37.0,
+      "condicao": "Chuvisco leve",
+      "condicao_codigo": 51,
+      "chuva_mm": 0.2,
+      "uv": 9.4,
+      "nascer_sol": "05:40",
+      "por_sol": "19:00"
+    },
+    {
+      "data": "2027-01-02",
+      "min": 21.7,
+      "max": 36.9,
+      "condicao": "Chuva isolada moderada",
+      "condicao_codigo": 81,
+      "chuva_mm": 7.5,
+      "uv": 5.5,
+      "nascer_sol": "05:41",
+      "por_sol": "19:01"
+    },
+    {
+      "data": "2027-01-03",
+      "min": 21.9,
+      "max": 34.2,
+      "condicao": "Chuvisco denso",
+      "condicao_codigo": 55,
+      "chuva_mm": 3.4,
+      "uv": 9.8,
+      "nascer_sol": "05:42",
+      "por_sol": "19:01"
+    },
+    {
+      "data": "2027-01-04",
+      "min": 21.4,
+      "max": 32.9,
+      "condicao": "Chuvisco moderado",
+      "condicao_codigo": 53,
+      "chuva_mm": 2.6,
+      "uv": 9.8,
+      "nascer_sol": "05:42",
+      "por_sol": "19:01"
+    },
+    {
+      "data": "2027-01-05",
+      "min": 21.6,
+      "max": 30.8,
+      "condicao": "Tempestade",
+      "condicao_codigo": 95,
+      "chuva_mm": 13.8,
+      "uv": 8.3,
+      "nascer_sol": "05:43",
+      "por_sol": "19:01"
+    },
+    {
+      "data": "2027-01-06",
+      "min": 21.8,
+      "max": 30.6,
+      "condicao": "Tempestade",
+      "condicao_codigo": 95,
+      "chuva_mm": 12.3,
+      "uv": 6.8,
+      "nascer_sol": "05:44",
+      "por_sol": "19:02"
+    },
+    {
+      "data": "2027-01-07",
+      "min": 21.5,
+      "max": 30.3,
+      "condicao": "Tempestade",
+      "condicao_codigo": 95,
+      "chuva_mm": 9.2,
+      "uv": 8.8,
+      "nascer_sol": "05:44",
+      "por_sol": "19:02"
+    }
+  ],
+  "queimadas": {
+    "focos_100km": 18,
+    "fonte": "NASA FIRMS / INPE",
+    "atualizado_em": "2027-01-01T15:12:27.915536+00:00"
+  },
+  "reservatorio": {
+    "nome": "Marimbondo",
+    "nivel_pct": 80.9,
+    "variacao_semana_pct": 0.0,
+    "data_medicao": "2026-12-31",
+    "distancia_km": 20.4,
+    "aproximado": true,
+    "tipo": "RCU",
+    "acumula": true,
+    "nota": "Reservatório hidrelétrico mais próximo (20km). Pode não ser o sistema de abastecimento desta cidade.",
+    "fonte": "ONS / ANA",
+    "atualizado_em": "2027-01-01T15:12:24.930625+00:00"
+  },
+  "uv": {
+    "indice": 9.4,
+    "categoria": "Muito Alto",
+    "fonte": "Open-Meteo",
+    "pico_inicio": "10:00",
+    "pico_fim": "14:00"
+  },
+  "qualidade_ar": {
+    "indice": 94,
+    "categoria": "Moderada",
+    "principal_poluente": "PM2.5",
+    "pm25": 10.5,
+    "pm10": 12.2,
+    "no2": 3.2,
+    "o3": 124.0,
+    "fonte": "Open-Meteo / Copernicus",
+    "atualizado_em": "2027-01-01T21:25:00.979681+00:00"
+  },
+  "sol": {
+    "nascer": "05:40",
+    "por": "19:00",
+    "duracao_h": 13.3,
+    "estacao": "Verão",
+    "fonte": "Open-Meteo"
+  },
+  "lua": {
+    "nome": "Quarto Minguante",
+    "iluminacao_pct": 44.0,
+    "fase_pct": 76.9,
+    "dias_proxima_cheia": 8,
+    "fonte": "Cálculo astronômico"
+  },
+  "temperatura_atual": 32.0,
+  "dengue": {
+    "nivel_alerta": 2,
+    "nivel_label": "Alerta",
+    "nivel_incidencia": 1,
+    "nivel_incidencia_label": "Média",
+    "casos_semana": 8,
+    "casos_estimados": 10,
+    "incidencia_100k": 166.1,
+    "populacao": 6022,
+    "semana_epidemiologica": 202650,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-12-28T18:50:04.198400+00:00"
+  },
+  "chikungunya": {
+    "nivel_alerta": 1,
+    "nivel_label": "Atenção",
+    "nivel_incidencia": 0,
+    "nivel_incidencia_label": "Baixa",
+    "casos_semana": 0,
+    "casos_estimados": 0,
+    "incidencia_100k": 0.0,
+    "populacao": 6022,
+    "semana_epidemiologica": 202650,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-12-28T18:50:04.198400+00:00"
+  },
+  "_clima_em": "2027-01-01T21:25:00.979681+00:00",
+  "vento": {
+    "velocidade_kmh": 2.3,
+    "direcao_graus": 288,
+    "direcao": "ONO",
+    "max_kmh": 21.0,
+    "rajada_kmh": 42.1,
+    "direcao_dominante": "E",
+    "fonte": "Open-Meteo"
+  },
+  "umidade_pct": 43,
+  "pressao_hpa": 1011,
+  "ponto_orvalho_c": 17.8,
+  "agua": {
+    "parametro": "Escherichia coli",
+    "amostras": 227,
+    "com_presenca": 0,
+    "pct_conformes": 100.0,
+    "periodo": "2026",
+    "fonte": "SISAGUA / Ministério da Saúde",
+    "atualizado_em": "2026-11-08T13:57:07.054740+00:00"
+  }
+}

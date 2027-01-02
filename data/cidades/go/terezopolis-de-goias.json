@@ -1,0 +1,149 @@
+{
+  "cidade": "Terezópolis de Goiás",
+  "estado": "GO",
+  "slug": "terezopolis-de-goias",
+  "latitude": -16.4423,
+  "longitude": -49.0731,
+  "atualizado_em": "2027-01-02T11:59:43.073478+00:00",
+  "previsao": [
+    {
+      "data": "2027-01-02",
+      "min": 19,
+      "max": 31,
+      "condicao": "Parcialmente Nublado",
+      "condicao_codigo": "pn",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2027-01-03",
+      "min": 18,
+      "max": 33,
+      "condicao": "Parcialmente Nublado",
+      "condicao_codigo": "pn",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2027-01-04",
+      "min": 17,
+      "max": 32,
+      "condicao": "Chuva",
+      "condicao_codigo": "c",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2027-01-05",
+      "min": 20,
+      "max": 31,
+      "condicao": "Parcialmente Nublado",
+      "condicao_codigo": "pn",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    }
+  ],
+  "reservatorio": {
+    "nome": "Corumba-4",
+    "nivel_pct": 67.5,
+    "variacao_semana_pct": 0.0,
+    "data_medicao": "2026-12-31",
+    "distancia_km": 95.4,
+    "aproximado": true,
+    "tipo": "RCU",
+    "acumula": true,
+    "nota": "Reservatório hidrelétrico mais próximo (95km). Pode não ser o sistema de abastecimento desta cidade.",
+    "fonte": "ONS / ANA",
+    "atualizado_em": "2027-01-01T15:12:24.930625+00:00"
+  },
+  "queimadas": {
+    "focos_100km": 4,
+    "fonte": "NASA FIRMS / INPE",
+    "atualizado_em": "2027-01-01T15:12:27.915536+00:00"
+  },
+  "uv": {
+    "indice": 8.2,
+    "categoria": "Muito Alto",
+    "fonte": "Open-Meteo",
+    "pico_inicio": "10:00",
+    "pico_fim": "14:00"
+  },
+  "qualidade_ar": {
+    "indice": 55,
+    "categoria": "Moderada",
+    "principal_poluente": "PM2.5",
+    "pm25": 22.2,
+    "pm10": 24.4,
+    "no2": 28.2,
+    "o3": 26.0,
+    "fonte": "Open-Meteo / Copernicus",
+    "atualizado_em": "2027-01-02T09:28:45.279620+00:00"
+  },
+  "sol": {
+    "nascer": "05:47",
+    "por": "18:52",
+    "duracao_h": 13.1,
+    "estacao": "Verão",
+    "fonte": "Open-Meteo"
+  },
+  "lua": {
+    "nome": "Quarto Minguante",
+    "iluminacao_pct": 34.0,
+    "fase_pct": 80.3,
+    "dias_proxima_cheia": 9,
+    "fonte": "Cálculo astronômico"
+  },
+  "temperatura_atual": 20.4,
+  "vento": {
+    "velocidade_kmh": 1.2,
+    "direcao_graus": 219,
+    "direcao": "SO",
+    "max_kmh": 9.3,
+    "rajada_kmh": 27.0,
+    "direcao_dominante": "ESE",
+    "fonte": "Open-Meteo"
+  },
+  "umidade_pct": 87,
+  "pressao_hpa": 1015,
+  "ponto_orvalho_c": 18.1,
+  "dengue": {
+    "nivel_alerta": 2,
+    "nivel_label": "Alerta",
+    "nivel_incidencia": 1,
+    "nivel_incidencia_label": "Média",
+    "casos_semana": 0,
+    "casos_estimados": 5,
+    "incidencia_100k": 63.8,
+    "populacao": 7842,
+    "semana_epidemiologica": 202651,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-12-30T16:06:30.772845+00:00"
+  },
+  "chikungunya": {
+    "nivel_alerta": 1,
+    "nivel_label": "Atenção",
+    "nivel_incidencia": 0,
+    "nivel_incidencia_label": "Baixa",
+    "casos_semana": 0,
+    "casos_estimados": 0,
+    "incidencia_100k": 0.0,
+    "populacao": 7842,
+    "semana_epidemiologica": 202651,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-12-30T16:06:30.772845+00:00"
+  },
+  "_clima_em": "2027-01-02T09:28:45.279620+00:00",
+  "agua": {
+    "parametro": "Escherichia coli",
+    "amostras": 47,
+    "com_presenca": 1,
+    "pct_conformes": 97.9,
+    "periodo": "2026",
+    "fonte": "SISAGUA / Ministério da Saúde",
+    "atualizado_em": "2026-11-15T14:24:23.360029+00:00"
+  }
+}

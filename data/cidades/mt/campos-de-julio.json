@@ -1,0 +1,149 @@
+{
+  "cidade": "Campos de Júlio",
+  "estado": "MT",
+  "slug": "campos-de-julio",
+  "latitude": -13.5798,
+  "longitude": -59.1931,
+  "atualizado_em": "2027-01-02T12:01:57.076258+00:00",
+  "previsao": [
+    {
+      "data": "2027-01-02",
+      "min": 23,
+      "max": 33,
+      "condicao": "Parcialmente Nublado",
+      "condicao_codigo": "pn",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2027-01-03",
+      "min": 22,
+      "max": 33,
+      "condicao": "Chuvas Isoladas",
+      "condicao_codigo": "ci",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2027-01-04",
+      "min": 20,
+      "max": 32,
+      "condicao": "Parcialmente Nublado",
+      "condicao_codigo": "pn",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    },
+    {
+      "data": "2027-01-05",
+      "min": 22,
+      "max": 30,
+      "condicao": "Chuva",
+      "condicao_codigo": "c",
+      "chuva_mm": 0,
+      "umidade": 0,
+      "uv": 0.0
+    }
+  ],
+  "reservatorio": {
+    "nome": "Juruena",
+    "nivel_pct": 80.0,
+    "variacao_semana_pct": 0.0,
+    "data_medicao": "2026-12-31",
+    "distancia_km": 28.3,
+    "aproximado": true,
+    "tipo": "FIO",
+    "acumula": false,
+    "nota": "Reservatório hidrelétrico mais próximo (28km). Pode não ser o sistema de abastecimento desta cidade.",
+    "fonte": "ONS / ANA",
+    "atualizado_em": "2027-01-01T15:12:24.930625+00:00"
+  },
+  "queimadas": {
+    "focos_100km": 0,
+    "fonte": "NASA FIRMS / INPE",
+    "atualizado_em": "2027-01-01T15:12:27.915536+00:00"
+  },
+  "uv": {
+    "indice": 9.6,
+    "categoria": "Muito Alto",
+    "fonte": "Open-Meteo",
+    "pico_inicio": "10:00",
+    "pico_fim": "14:00"
+  },
+  "qualidade_ar": {
+    "indice": 43,
+    "categoria": "Boa",
+    "principal_poluente": "PM2.5",
+    "pm25": 7.0,
+    "pm10": 7.7,
+    "no2": 6.6,
+    "o3": 24.0,
+    "fonte": "Open-Meteo / Copernicus",
+    "atualizado_em": "2027-01-02T09:28:45.279620+00:00"
+  },
+  "sol": {
+    "nascer": "06:33",
+    "por": "19:28",
+    "duracao_h": 12.9,
+    "estacao": "Verão",
+    "fonte": "Open-Meteo"
+  },
+  "lua": {
+    "nome": "Quarto Minguante",
+    "iluminacao_pct": 34.0,
+    "fase_pct": 80.3,
+    "dias_proxima_cheia": 9,
+    "fonte": "Cálculo astronômico"
+  },
+  "temperatura_atual": 22.1,
+  "vento": {
+    "velocidade_kmh": 7.5,
+    "direcao_graus": 147,
+    "direcao": "SSE",
+    "max_kmh": 12.1,
+    "rajada_kmh": 37.1,
+    "direcao_dominante": "ESE",
+    "fonte": "Open-Meteo"
+  },
+  "umidade_pct": 91,
+  "pressao_hpa": 1013,
+  "ponto_orvalho_c": 20.5,
+  "dengue": {
+    "nivel_alerta": 1,
+    "nivel_label": "Atenção",
+    "nivel_incidencia": 0,
+    "nivel_incidencia_label": "Baixa",
+    "casos_semana": 0,
+    "casos_estimados": 0,
+    "incidencia_100k": 0.0,
+    "populacao": 9039,
+    "semana_epidemiologica": 202651,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-12-30T16:06:30.772845+00:00"
+  },
+  "chikungunya": {
+    "nivel_alerta": 1,
+    "nivel_label": "Atenção",
+    "nivel_incidencia": 0,
+    "nivel_incidencia_label": "Baixa",
+    "casos_semana": 0,
+    "casos_estimados": 0,
+    "incidencia_100k": 0.0,
+    "populacao": 9039,
+    "semana_epidemiologica": 202651,
+    "fonte": "InfoDengue / Fiocruz / SVS",
+    "atualizado_em": "2026-12-30T16:06:30.772845+00:00"
+  },
+  "_clima_em": "2027-01-02T09:28:45.279620+00:00",
+  "agua": {
+    "parametro": "Escherichia coli",
+    "amostras": 100,
+    "com_presenca": 0,
+    "pct_conformes": 100.0,
+    "periodo": "2026",
+    "fonte": "SISAGUA / Ministério da Saúde",
+    "atualizado_em": "2026-11-15T14:24:23.360029+00:00"
+  }
+}
